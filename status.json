@@ -1,0 +1,10 @@
+{
+  "overall": "operational",
+  "updated": "2026-07-12T12:00:00Z",
+  "notice": "",
+  "services": [
+    { "name": "Payments", "status": "operational" },
+    { "name": "Auto-Delivery", "status": "operational" },
+    { "name": "Bot", "status": "operational" }
+  ]
+}
